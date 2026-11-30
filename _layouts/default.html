@@ -15,7 +15,7 @@
 <body>
   <header>
     <h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
-    <p>{{ site.description }}<br /><a href="about.html">more...</a></p>
+    <p>{{ site.description }}<br /><a href="{{ '/about.html' | relative_url }}">more...</a></p>
   </header>
   <main>
     {{ content }}
