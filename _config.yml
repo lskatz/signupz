@@ -3,6 +3,7 @@ description: Create sign up lists and make RSVPs on those lists
 
 baseurl: /signupz
 repository: lskatz/signupz
+url: https://lskatz.github.io
 
 signupz:
   # GitHub usernames who may /approve new-list requests. Anyone with write
