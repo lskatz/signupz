@@ -1,5 +1,5 @@
 title: Signupz
-description: Sign up with your GitHub account.
+description: Create sign up lists and make RSVPs on those lists
 
 baseurl: /signupz
 repository: lskatz/signupz
@@ -13,6 +13,11 @@ signupz:
   # true: a request opened by an approver is created right away.
   # false: every request waits for an /approve comment, even an approver's own.
   auto_approve_own: false
+
+github:
+  owner: lskatz
+  repo: signupz
+  repository_url: https://github.com/lskatz/signupz
 
 exclude:
   - signup/
