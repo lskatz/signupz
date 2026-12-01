@@ -1,9 +1,11 @@
 {
   "list_id": "test-2026-11-22",
   "issue": 1,
-  "last_comment_id": 7090683634,
-  "manual_status": null,
-  "closed_announced": false,
+  "last_comment_id": 7295891539,
+  "manual_status": "closed",
+  "closed_announced": true,
+  "reopen_comment_id": 0,
+  "request": "",
   "claims": [
     {
       "item": "main",
@@ -21,7 +23,7 @@
     }
   ],
   "view": {
-    "status": "open",
+    "status": "closed",
     "closes_display": "end of Tue Dec 15, 2026 (America/New_York)",
     "issue_url": "https://github.com/lskatz/signupz/issues/1",
     "counts": {
