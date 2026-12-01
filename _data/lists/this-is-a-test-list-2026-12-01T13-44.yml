@@ -1,0 +1,24 @@
+# Created from issue #5 by the signupz bot. Edit freely, but never change `id`.
+id: this-is-a-test-list-2026-12-01T13-44
+title: This is a test list
+description: Bring your stuff to the place.
+timezone: America/New_York
+items:
+- name: main-dish
+  label: Main dish
+  max: 2
+- name: side-dish
+  label: Side dish
+  max: 4
+- name: dessert
+  label: Dessert
+  max: 3
+  description: store-bought is fine
+- name: drinks
+  label: Drinks
+- name: plates-cups-and-napkins
+  label: Plates, cups and napkins
+  max: 1
+- name: peach-cobbler
+  label: Peach cobbler
+  max: 1000

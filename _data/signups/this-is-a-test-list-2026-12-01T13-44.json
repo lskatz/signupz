@@ -1,0 +1,23 @@
+{
+  "list_id": "this-is-a-test-list-2026-12-01T13-44",
+  "issue": 5,
+  "last_comment_id": 7321568851,
+  "manual_status": null,
+  "closed_announced": false,
+  "reopen_comment_id": 0,
+  "request": "### Description\n\nBring your stuff to the place.\n\n### Items\n\n- Main dish (2)\n- Side dish (4)\n- Dessert (3): store-bought is fine\n- Drinks\n- Plates, cups and napkins (1)\n- Peach cobbler (1000)\n\n\n### Sign-ups close\n\n_No response_\n\n### Time zone\n\nAmerica/New_York",
+  "claims": [],
+  "view": {
+    "status": "open",
+    "closes_display": "",
+    "issue_url": "https://github.com/lskatz/signupz/issues/5",
+    "counts": {
+      "main-dish": 0,
+      "side-dish": 0,
+      "dessert": 0,
+      "drinks": 0,
+      "plates-cups-and-napkins": 0,
+      "peach-cobbler": 0
+    }
+  }
+}
